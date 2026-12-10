@@ -26,7 +26,11 @@
 
 ## 🛠 Tech Stack
 
-[[https://skillicons.dev/icons?i=swift,py,ts,js,rust,cpp,react,vue,fastapi,sqlite,mysql,docker,git,linux]](https://skillicons.dev)
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=swift,py,ts,js,rust,cpp,react,vue,fastapi,sqlite,mysql,docker,git,linux" alt="My Skills" />
+  </a>
+</p>
 
 ---
 
